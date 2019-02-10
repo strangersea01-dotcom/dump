@@ -1,0 +1,11 @@
+==========================================================
+RISC-V Crypto Regression Summary (NUM_TESTS=5, INSTS=50)
+==========================================================
+[PASS] rand_test_0 (seed=1000)
+[PASS] rand_test_1 (seed=1001)
+[PASS] rand_test_2 (seed=1002)
+[PASS] rand_test_3 (seed=1003)
+[PASS] rand_test_4 (seed=1004)
+----------------------------------------------------------
+TOTAL: 5 | PASSED: 5 | FAILED: 0
+Report saved to: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/VERIF/reports/latest_regression/regression_summary.txt

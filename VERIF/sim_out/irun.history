@@ -1,0 +1,1 @@
+s1(10Feb2019:12:58:54):  irun -64bit -sv -timescale 1ns/1ps -define HEX_DIR="../MEMORY" -f ../rtl/file_list.f ../tb/crypto_tracer.v ../tb/crypto_top_tb.v -top tb_top 

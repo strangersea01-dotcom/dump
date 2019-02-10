@@ -1,0 +1,18 @@
+-MSS\ 
+-dumpxst\ 
+riscv_scalar_cryptography_proscessor_0x57bec08c\ 
+-LOG_FD\ 
+4\ 
+-neverwarn\ 
+-reduce_messages\ 
+-nocopyright\ 
+-specificunit\ 
+worklib.riscv_scalar_cryptography_proscessor:v\ 
+-SV\ 
+-cdslib\ 
+./INCA_libs/irun.lnx8664.15.20.nc/cds.lib\ 
+-hdlvar\ 
+./INCA_libs/irun.lnx8664.15.20.nc/hdl.var\ 
+-runmode\ 
+-propfile ./INCA_libs/irun.lnx8664.15.20.nc/.cdssvbind/cds_tmp_svbind_single_00010b38_a8c0d40c_1.sva \ 
+/home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/riscv_scalar_cryptography_processor.v \ 

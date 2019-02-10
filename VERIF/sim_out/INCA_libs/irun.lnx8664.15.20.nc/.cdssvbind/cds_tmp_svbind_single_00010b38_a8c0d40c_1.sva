@@ -1,0 +1,15 @@
+vunit cds_psl1 (riscv_scalar_cryptography_proscessor) {
+(*cds_generated_bind_instance*)
+`line 51 "../tb/crypto_top_tb.v" 0
+crypto_tracer #(.LOG_FILE("../../VERIF/build/rtl_trace.log")
+) u_tracer (
+.clk(clk), 
+.rst(rst), 
+.fetch_pc(pc_inst_wire), 
+.inst(fetch_inst_out_w), 
+.rd_wen(reg_enable_wb), 
+.rd_waddr(rd_addr_w_wb), 
+.rd_wdata(data_to_reg_w));
+
+}
+

@@ -1,0 +1,103 @@
+#!/usr/bin/env tclsh
+
+if {$argc < 4} {
+    puts stderr "Usage: $argv0 <out_S_file> <num_insts> <base_seed> <test_idx> \[chain_prob_0_to_100\]"
+    exit 1
+}
+
+set out_file   [lindex $argv 0]
+set num_insts  [expr {int([lindex $argv 1])}]
+set base_seed  [expr {int([lindex $argv 2])}]
+set test_idx   [expr {int([lindex $argv 3])}]
+set chain_prob [expr {$argc >= 5 ? int([lindex $argv 4]) : 40}]
+
+set seed [expr {$base_seed + $test_idx}]
+expr {srand($seed)}
+
+proc rand_u32 {} {
+    set hi [expr {int(rand() * 0x10000)}]
+    set lo [expr {int(rand() * 0x10000)}]
+    return [expr {($hi << 16) | $lo}]
+}
+
+proc rand_rd {} {
+    return [expr {5 + int(rand() * 21)}]
+}
+
+proc rand_rs {} {
+    return [expr {5 + int(rand() * 21)}]
+}
+
+proc enc_r3 {funct7 rs2 rs1 funct3 rd opcode} {
+    set word [expr {
+        (($funct7 & 0x7F) << 25) |
+        (($rs2    & 0x1F) << 20) |
+        (($rs1    & 0x1F) << 15) |
+        (($funct3 & 0x7)  << 12) |
+        (($rd     & 0x1F) << 7)  |
+        ($opcode & 0x7F)
+    }]
+    return [format "0x%08x" $word]
+}
+
+set sha_ops {
+    {sha256sum0 0}
+    {sha256sum1 1}
+    {sha256sig0 2}
+    {sha256sig1 3}
+}
+
+set fh [open $out_file "w"]
+puts $fh "# test_idx=$test_idx | seed=$seed | num_insts=$num_insts | chain_prob=$chain_prob%"
+puts $fh ".section .text"
+puts $fh ".globl _start"
+puts $fh "_start:"
+
+for {set r 5} {$r <= 10} {incr r} {
+    set val [rand_u32]
+    set upper [expr {(($val + 0x800) >> 12) & 0xFFFFF}]
+    set lower [expr {$val - ($upper << 12)}]
+    if {$lower < -2048} {
+        set upper [expr {($upper - 1) & 0xFFFFF}]
+        set lower [expr {$val - ($upper << 12)}]
+    } elseif {$lower > 2047} {
+        set upper [expr {($upper + 1) & 0xFFFFF}]
+        set lower [expr {$val - ($upper << 12)}]
+    }
+    puts $fh [format "    lui  x%d, 0x%x" $r $upper]
+    puts $fh [format "    addi x%d, x%d, %d" $r $r $lower]
+}
+
+set prev_rd 5
+
+for {set i 0} {$i < $num_insts} {incr i} {
+    set use_chain [expr {int(rand() * 100) < $chain_prob}]
+    set rs1 [expr {$use_chain ? $prev_rd : [rand_rs]}]
+    set rs2 [rand_rs]
+    set rd  [rand_rd]
+
+    set kind [expr {int(rand() * 3)}]
+    switch -- $kind {
+        0 {
+            set word [enc_r3 0x04 $rs2 $rs1 0x4 $rd 0x33]
+            puts $fh [format "    .word %s  # pack x%d, x%d, x%d" $word $rd $rs1 $rs2]
+        }
+        1 {
+            set bs [expr {int(rand() * 4)}]
+            set f7 [expr {($bs << 5) | 0x13}]
+            set word [enc_r3 $f7 $rs2 $rs1 0x0 $rd 0x33]
+            puts $fh [format "    .word %s  # aes32esmi x%d, x%d, x%d, %d" $word $rd $rs1 $rs2 $bs]
+        }
+        2 {
+            set entry [lindex $sha_ops [expr {int(rand() * [llength $sha_ops])}]]
+            lassign $entry mnemonic subop
+            set word [enc_r3 0x08 $subop $rs1 0x0 $rd 0x33]
+            puts $fh [format "    .word %s  # %s x%d, x%d" $word $mnemonic $rd $rs1]
+        }
+    }
+
+    set prev_rd $rd
+}
+
+close $fh
+puts "Wrote $out_file (test_idx=$test_idx, seed=$seed)"

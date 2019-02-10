@@ -1,0 +1,62 @@
+============================================================================
+   RISC-V Scalar Cryptography Verification Report (20190210_125852)
+============================================================================
+Test Binary                    : /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/VERIF/build/rand_test_2.bin
+Spike Golden Trace (Test Body) : 50 instructions
+RTL Simulation Log             : 50 instructions
+Report Directory               : /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/VERIF/reports/run_20190210_125852
+----------------------------------------------------------------------------
+[PASS] Inst #01 | 0x00000000 (0x6103db33) x22 0x00070000
+[PASS] Inst #02 | 0x00000004 (0x0a9b1933) x18 0x003f0000
+[PASS] Inst #03 | 0x00000008 (0x0ae93933) x18 0x00000000
+[PASS] Inst #04 | 0x0000000c (0x40fa69b3) x19 0xfffffff4
+[PASS] Inst #05 | 0x00000010 (0x60859433) x8  0x00000b00
+[PASS] Inst #06 | 0x00000014 (0x101c9493) x9  0x67200c80
+[PASS] Inst #07 | 0x00000018 (0x0b439cb3) x25 0x0000006c
+[PASS] Inst #08 | 0x0000001c (0x097bcc33) x24 0x00170017
+[PASS] Inst #09 | 0x00000020 (0x090c77b3) x15 0x00001017
+[PASS] Inst #10 | 0x00000024 (0x08fb5b93) x23 0x01000300
+[PASS] Inst #11 | 0x00000028 (0x22ab82b3) x5  0x01000367
+[PASS] Inst #12 | 0x0000002c (0x10129c93) x25 0x70e5938d
+[PASS] Inst #13 | 0x00000030 (0x08f71993) x19 0x00000054
+[PASS] Inst #14 | 0x00000034 (0x10359893) x17 0x0004e000
+[PASS] Inst #15 | 0x00000038 (0x272c0bb3) x23 0xa57463d1
+[PASS] Inst #16 | 0x0000003c (0x61295ab3) x21 0x00000000
+[PASS] Inst #17 | 0x00000040 (0x08f45a13) x20 0x00300010
+[PASS] Inst #18 | 0x00000044 (0x100b9c93) x25 0xa65f75c2
+[PASS] Inst #19 | 0x00000048 (0x22eb8633) x12 0xa574637a
+[PASS] Inst #20 | 0x0000004c (0x22ba05b3) x11 0x0030003b
+[PASS] Inst #21 | 0x00000050 (0x6164d4b3) x9  0x67200c80
+[PASS] Inst #22 | 0x00000054 (0x100a9293) x5  0x00000000
+[PASS] Inst #23 | 0x00000058 (0x08f2d793) x15 0x00000000
+[PASS] Inst #24 | 0x0000005c (0x08f7d993) x19 0x00000000
+[PASS] Inst #25 | 0x00000060 (0x4149e333) x6  0xffcfffef
+[PASS] Inst #26 | 0x00000064 (0x41337433) x8  0xffcfffef
+[PASS] Inst #27 | 0x00000068 (0x40744c33) x24 0x00300017
+[PASS] Inst #28 | 0x0000006c (0x26a68433) x8  0xa96767c3
+[PASS] Inst #29 | 0x00000070 (0x0b2419b3) x19 0x00000000
+[PASS] Inst #30 | 0x00000074 (0x416a4633) x12 0xffc8ffef
+[PASS] Inst #31 | 0x00000078 (0x08f61513) x10 0xfffff4d5
+[PASS] Inst #32 | 0x0000007c (0x091543b3) x7  0xe000f4d5
+[PASS] Inst #33 | 0x00000080 (0x4197c2b3) x5  0x59a08a3d
+[PASS] Inst #34 | 0x00000084 (0x10329813) x16 0x544f6fc6
+[PASS] Inst #35 | 0x00000088 (0x613bd633) x12 0xa57463d1
+[PASS] Inst #36 | 0x0000008c (0x08f65713) x14 0xc4583e9d
+[PASS] Inst #37 | 0x00000090 (0x40b776b3) x13 0xc4483e84
+[PASS] Inst #38 | 0x00000094 (0x40c6e7b3) x15 0xdecbbeae
+[PASS] Inst #39 | 0x00000098 (0x27078633) x12 0x197f0add
+[PASS] Inst #40 | 0x0000009c (0x0a9614b3) x9  0x1358f280
+[PASS] Inst #41 | 0x000000a0 (0x273c0c33) x24 0xa55363d1
+[PASS] Inst #42 | 0x000000a4 (0x0a98bcb3) x25 0x00004272
+[PASS] Inst #43 | 0x000000a8 (0x40ccc433) x8  0xe680b750
+[PASS] Inst #44 | 0x000000ac (0x60945633) x12 0xe680b750
+[PASS] Inst #45 | 0x000000b0 (0x10239c93) x25 0x8af56773
+[PASS] Inst #46 | 0x000000b4 (0x10171b13) x22 0x88b6a51f
+[PASS] Inst #47 | 0x000000b8 (0x098b44b3) x9  0x63d1a51f
+[PASS] Inst #48 | 0x000000bc (0x40b4ec33) x24 0xffdfffdf
+[PASS] Inst #49 | 0x000000c0 (0x415c42b3) x5  0x00200020
+[PASS] Inst #50 | 0x000000c4 (0x0962cc33) x24 0xa51f0020
+============================================================================
+SUMMARY: 50/50 Passed | 0 Failed/Missing
+Full Report Saved To: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/VERIF/reports/run_20190210_125852/verification_report.log
+============================================================================

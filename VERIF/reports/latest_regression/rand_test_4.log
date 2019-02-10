@@ -1,0 +1,306 @@
+[CLEAN] Removed simulation directories and logs.
+make[1]: Warning: File `/home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/VERIF/tests/spike_wrapper.S' has modification time 385736 s in the future
+[PYTHON]  Generating gpr_init.inc from gpr.hex...
+[SUCCESS] Generated Spike GPR init file -> /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/VERIF/build/gpr_init.inc
+[CC-SPK]  Building wrapped Spike ELF: rand_test_4_spike.elf
+[SPIKE]   Running golden reference simulation on: rand_test_4_spike.elf
+[SUCCESS] Spike commit log saved -> /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/VERIF/build/rand_test_4_spike.log
+[CC-RTL]  Compiling pure test body: rand_test_4.S
+[OBJCOPY] Extracting raw text binary for RTL...
+[PYTHON]  Splitting binary into timestamped RTL hex memories...
+[SUCCESS] Archived run to /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/MEMORY/run_20190210_125854
+[SUCCESS] Updated 'current' link -> /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/MEMORY/run_20190210_125854
+[MAKE] Syncing active hex files to VERIF/MEMORY...
+[MAKE] Running Cadence Xcelium simulation...
+irun(64): 15.20-s051: (c) Copyright 1995-2018 Cadence Design Systems, Inc.
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/mux_21.v
+	module worklib.mux:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/mux_31.v
+	module worklib.mux31:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/mux31.v
+	module worklib.mux3_1:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/pc.v
+	module worklib.pc:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/pc_adder.v
+	module worklib.pc_add:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/pc_top.v
+	module worklib.pc_top:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/im_mem0.v
+	module worklib.im_mem0:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/im_mem1.v
+	module worklib.im_mem1:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/im_mem2.v
+	module worklib.im_mem2:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/im_mem3.v
+	module worklib.im_mem3:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/im_mem_top.v
+	module worklib.instruction_memory_top:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/Fetch_cycle.v
+	module worklib.fetch_cycle:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/riscv_control_unit.v
+	module worklib.riscv_control_unit:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/sign_extend.v
+	module worklib.sign_extend:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/register_file.v
+	module worklib.gpr:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/decoder_cycle.v
+	module worklib.decode_cycle:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/bit_andn.v
+	module worklib.bit_andn:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/bit_brev.v
+	module worklib.bit_brev8:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/bit_orn.v
+	module worklib.bit_orn:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/bit_packh.v
+	module worklib.bit_packh:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/bit_pack.v
+	module worklib.bit_pack:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/bit_rev8.v
+	module worklib.bit_rev8:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/bit_rol.v
+	module worklib.bit_rol:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/bit_rori.v
+	module worklib.bit_rori:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/bit_unzip.v
+	module worklib.bit_unzip:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/bit_xnor.v
+	module worklib.bit_xnor:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/bit_zip.v
+	module worklib.bit_zip:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/bit_ror.v
+	module worklib.bit_ror:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/bitmanipulation.v
+	module worklib.bitmanipulation:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/carry_less_multiplication.v
+	module worklib.carry_less_mul:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/carry_less_engine.v
+	module worklib.carry_less_mul_top:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/sbox_values.v
+	module worklib.aes_sbox:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/mix_op.v
+	module worklib.mix_op:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/aes32esi.v
+	module worklib.aes32esi:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/aes32esmi.v
+	module worklib.aes32esmi:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/aes_engine.v
+	module worklib.aes_engine:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/sha256_msg_datapath.v
+	module worklib.sha256_msg_datapath:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/sha256_round.v
+	module worklib.sha256_round:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/sha_engine.v
+	module worklib.sha_engine:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/crypto_engine.v
+	module worklib.crypto_engine:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/execute_cycle.v
+	module worklib.execute_cycle:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/data_memory.v
+	module worklib.data_memory:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/data_memory_top.v
+	module worklib.data_memory_top:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/write_back_cycle.v
+	module worklib.write_back_cycle:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/hazard_unit.v
+	module worklib.forward_unit:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/performance.v
+	module worklib.PerformanceCounter:v
+		errors: 0, warnings: 0
+file: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/CRYPTO_CORE/CORE/riscv_scalar_cryptography_processor.v
+	module worklib.riscv_scalar_cryptography_proscessor:v
+		errors: 0, warnings: 0
+file: ../tb/crypto_tracer.v
+	module worklib.crypto_tracer:v
+		errors: 0, warnings: 0
+file: ../tb/crypto_top_tb.v
+	module worklib.tb_top:v
+		errors: 0, warnings: 0
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+	Top level design units:
+		tb_top
+ncelab: *W,DSEMEL: This SystemVerilog design will be simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.aes32esi:v <0x095562a2>
+			streams:   3, words:  1176
+		worklib.aes32esmi:v <0x3d31d8c0>
+			streams:   4, words:  1440
+		worklib.aes_engine:v <0x4e102343>
+			streams:   1, words:   214
+		worklib.aes_sbox:v <0x48d1e20b>
+			streams:   1, words:  6118
+		worklib.bit_andn:v <0x48a55b2e>
+			streams:   1, words:   181
+		worklib.bit_brev8:v <0x3ec5ff4d>
+			streams:   1, words:  1168
+		worklib.bit_orn:v <0x4249a795>
+			streams:   1, words:   198
+		worklib.bit_pack:v <0x028830ef>
+			streams:   1, words:   190
+		worklib.bit_packh:v <0x1e8ceff2>
+			streams:   1, words:   204
+		worklib.bit_rev8:v <0x5ea37c42>
+			streams:   1, words:   267
+		worklib.bit_rol:v <0x27e6ea42>
+			streams:   3, words:   921
+		worklib.bit_ror:v <0x0cc76ac8>
+			streams:   4, words:  1275
+		worklib.bit_unzip:v <0x2b4fb6d3>
+			streams:   1, words:  5070
+		worklib.bit_xnor:v <0x3716242f>
+			streams:   1, words:   178
+		worklib.bit_zip:v <0x04a21264>
+			streams:   1, words:  5070
+		worklib.bitmanipulation:v <0x36869d31>
+			streams:   1, words:   616
+		worklib.carry_less_mul:v <0x65c2c5ed>
+			streams:   1, words: 24223
+		worklib.carry_less_mul_top:v <0x2ee4f790>
+			streams:   1, words:   316
+		worklib.crypto_tracer:v <0x5922c36e>
+			streams:  10, words:  3951
+		worklib.data_memory:v <0x7396c05f>
+			streams:   5, words:  1867
+		worklib.data_memory_top:v <0x28d83f05>
+			streams:   6, words:  1083
+		worklib.decode_cycle:v <0x7da336e5>
+			streams:   3, words:  3866
+		worklib.execute_cycle:v <0x7e2cc62d>
+			streams:   3, words:  1506
+		worklib.fetch_cycle:v <0x66dc06d8>
+			streams:   2, words:   792
+		worklib.forward_unit:v <0x581f3a34>
+			streams:   1, words:  1143
+		worklib.gpr:v <0x2ab253a8>
+			streams:   6, words:  2465
+		worklib.im_mem0:v <0x22719d85>
+			streams:   4, words:  1398
+		worklib.im_mem1:v <0x0d2c5171>
+			streams:   4, words:  1398
+		worklib.im_mem2:v <0x4d2cb4ff>
+			streams:   4, words:  1398
+		worklib.im_mem3:v <0x6271780b>
+			streams:   4, words:  1398
+		worklib.instruction_memory_top:v <0x06718920>
+			streams:   5, words:   809
+		worklib.mix_op:v <0x60818eba>
+			streams:   5, words:  4203
+		worklib.mux31:v <0x171a9aa7>
+			streams:   1, words:   699
+		worklib.mux3_1:v <0x30bb50ef>
+			streams:   1, words:   546
+		worklib.mux:v <0x3b0fb0fd>
+			streams:   1, words:   234
+		worklib.pc:v <0x04a9c94f>
+			streams:   2, words:   536
+		worklib.pc_add:v <0x149a9f45>
+			streams:   1, words:   169
+		worklib.pc_top:v <0x0ef487dd>
+			streams:   2, words:   375
+		worklib.riscv_control_unit:v <0x7671f4ab>
+			streams:   2, words: 16821
+		worklib.riscv_scalar_cryptography_proscessor:v <0x06abcfec>
+			streams:   9, words:  1520
+		worklib.sha256_msg_datapath:v <0x4934858f>
+			streams:  12, words:  5285
+		worklib.sha256_round:v <0x0a8880a2>
+			streams:   9, words:  3439
+		worklib.sha_engine:v <0x19375a73>
+			streams:   3, words:   652
+		worklib.sign_extend:v <0x18e55a86>
+			streams:   1, words:   461
+		worklib.tb_top:v <0x6abb5107>
+			streams:   4, words:  2511
+		worklib.write_back_cycle:v <0x703f2909>
+			streams:   3, words:  1332
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                53      48
+		Registers:             110     106
+		Scalar wires:           31       -
+		Expanded wires:         32       1
+		Vectored wires:        150       -
+		Always blocks:          33      29
+		Initial blocks:         13      10
+		Cont. assignments:      56      78
+		Pseudo assignments:     20      20
+		Simulation timescale:  1ps
+	Writing initial simulation snapshot: worklib.tb_top:v
+Loading snapshot worklib.tb_top:v .................... Done
+ncsim: *W,DSEM2009: This SystemVerilog design is simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+ncsim> source /tools/cadence/INCISIVE152/tools/inca/files/ncsimrc
+ncsim> run
+ncsim: *W,SHMPAAX: some objects excluded from $shm_probe due to access restrictions, use +access+r on command line for access to all objects.
+            File: ../tb/crypto_top_tb.v, line = 46, pos = 13
+           Scope: tb_top
+            Time: 0 FS + 0
+
+[TB] RTL Simulation Completed. Trace saved to VERIF/build/rtl_trace.log
+Simulation complete via $finish(1) at time 2020 NS + 0
+../tb/crypto_top_tb.v:39         $finish;
+ncsim> exit
+[SUCCESS] RTL Trace generated at VERIF/build/rtl_trace.log
+[MAKE] Comparing RTL trace against Spike Golden Model...
+============================================================================
+   RISC-V Scalar Cryptography Verification Report (20190210_125855)
+============================================================================
+Test Binary                    : /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/VERIF/build/rand_test_4.bin
+Spike Golden Trace (Test Body) : 50 instructions
+RTL Simulation Log             : 50 instructions
+Report Directory               : /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/VERIF/reports/run_20190210_125855
+----------------------------------------------------------------------------
+No mismatches found!
+============================================================================
+SUMMARY: 50/50 Passed | 0 Failed/Missing
+Full Report Saved To: /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/VERIF/reports/run_20190210_125855/verification_report.log
+============================================================================
+[92m[TEST PASSED] RTL matches Spike Golden Model 100%![0m
+make[1]: warning:  Clock skew detected.  Your build may be incomplete.

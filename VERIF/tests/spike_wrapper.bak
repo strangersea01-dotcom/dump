@@ -1,0 +1,27 @@
+.section .text.init
+.global _start
+
+_start:
+    .include "gpr_init.inc"
+
+    # ---------------------------------------------------------
+    # Assembler pastes crypto_body.S here
+    # ---------------------------------------------------------
+    .include "crypto_body.S"
+
+    # ---------------------------------------------------------
+    # 3. TERMINATION: Tell Spike to stop simulation (HTIF)
+    # ---------------------------------------------------------
+    li x28, 1            # Use x28 (t3) so we don't overwrite x5/x6 results
+    la x29, tohost       # Load address of tohost into x29 (t4)
+    sw x28, 0(x29)       # Write 1 to tohost to trigger Spike exit
+
+1:  j 1b                 # Wait loop until Spike halts
+
+# HTIF memory section required by Spike
+.section .tohost, "aw", @progbits
+.align 6
+.global tohost
+tohost: .dword 0
+.global fromhost
+fromhost: .dword 0

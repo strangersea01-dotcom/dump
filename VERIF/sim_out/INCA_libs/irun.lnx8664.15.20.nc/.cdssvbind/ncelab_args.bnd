@@ -1,0 +1,1 @@
+-f /home/vv2trainee25/Desktop/shashank/crypto_work/crypto_verif/VERIF/sim_out/INCA_libs/irun.lnx8664.15.20.nc/ncelab.args -CHECK_VERSION "TOOL:	irun(64)	15.20-s051" -LOG_FD 4 -reinvoke ./INCA_libs/irun.lnx8664.15.20.nc/.cdssvbind/stf_00010b38_a8c0d40c.txt -symreinvoke extbind_reinvoke -nocopyright -append_log 
