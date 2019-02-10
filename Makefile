@@ -136,14 +136,13 @@ mem_sync: hex
 # 2. Run batch simulation using Cadence Xcelium
 rtl_sim: mem_sync
 	@echo "[MAKE] Running Cadence Xcelium simulation..."
-	@cd $(SIM_DIR) && irun -64bit -sv -timescale 1ns/1ps -f $(RTL_FLIST) $(TB_FILES) -top $(TB_TOP)
+	@cd $(SIM_DIR) && irun -64bit -sv -timescale 1ns/1ps -define HEX_DIR=\"../MEMORY\" -f $(RTL_FLIST) $(TB_FILES) -top $(TB_TOP)
 	@echo "[SUCCESS] RTL Trace generated at $(RTL_LOG)"
 
 # 3. Clean simulation artifacts
 clean_sim:
-	@rm -rf $(SIM_DIR) $(SIM_MEM_DIR) $(RTL_LOG) xcelium.d irun.history irun.log
+	@rm -rf $(SIM_DIR) $(SIM_MEM_DIR) xcelium.d irun.history irun.log
 	@echo "[CLEAN] Removed simulation directories and logs."
-
 # ==============================================================================
 # Golden Comparison Targets
 # ==============================================================================
