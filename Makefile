@@ -29,7 +29,7 @@ BASE_SEED  ?= 1000
 CHAIN_PROB ?= 40
 GEN_TCL = $(DIR_SCRIPTS)/inst_gen.tcl
 REG_TAG    := $(shell date +%Y%m%d_%H%M%S)
-REG_DIR     = $(ROOT_DIR)/VERIF/reports/regression_$(REG_TAG)
+REG_DIR     = $(ROOT_DIR)/VERIF/reports/latest_regression
 REG_REPORT  = $(REG_DIR)/regression_summary.txt
 
 ARCH_FLAGS = -march=rv32im_zbkb_zbkc_zkne_zknh -mabi=ilp32
@@ -116,12 +116,22 @@ clean:
 # ==============================================================================
 
 # 1. Sync active instruction hex files & baseline memories into VERIF/MEMORY
+#mem_sync: hex
+#	@echo "[MAKE] Syncing active hex files to $(SIM_MEM_DIR)..."
+#	@mkdir -p $(SIM_MEM_DIR) $(SIM_DIR) VERIF/build
+#	@cp -f $(CORE_MEM_DIR)/current/byte_*.hex $(SIM_MEM_DIR)/
+#	@cp -f $(CORE_MEM_DIR)/gpr.hex $(SIM_MEM_DIR)/
+#	@cp -f $(CORE_MEM_DIR)/data_memory.hex $(SIM_MEM_DIR)/
 mem_sync: hex
 	@echo "[MAKE] Syncing active hex files to $(SIM_MEM_DIR)..."
 	@mkdir -p $(SIM_MEM_DIR) $(SIM_DIR) VERIF/build
-	@cp -f $(CORE_MEM_DIR)/current/byte_*.hex $(SIM_MEM_DIR)/
-	@cp -f $(CORE_MEM_DIR)/gpr.hex $(SIM_MEM_DIR)/
+	@cp -f $(CORE_MEM_DIR)/current/byte_0.hex $(SIM_MEM_DIR)/inst0.hex
+	@cp -f $(CORE_MEM_DIR)/current/byte_1.hex $(SIM_MEM_DIR)/inst1.hex
+	@cp -f $(CORE_MEM_DIR)/current/byte_2.hex $(SIM_MEM_DIR)/inst2.hex
+	@cp -f $(CORE_MEM_DIR)/current/byte_3.hex $(SIM_MEM_DIR)/inst3.hex
+	@cp -f $(CORE_MEM_DIR)/gpr.hex $(SIM_MEM_DIR)/gpr_spike.hex
 	@cp -f $(CORE_MEM_DIR)/data_memory.hex $(SIM_MEM_DIR)/
+
 
 # 2. Run batch simulation using Cadence Xcelium
 rtl_sim: mem_sync
@@ -149,9 +159,13 @@ check: verify
 
 
 
-.PHONY: gen_batch regress
+.PHONY: clean_regress gen_batch regress
 
-gen_batch:
+clean_regress:
+	@echo "[CLEAN]   Wiping previous regression tests, reports, build, and sim files..."
+	@rm -rf $(REPORTS_DIR)/* $(DIR_TESTS)/rand_test_*.S $(DIR_BUILD) $(SIM_DIR) $(SIM_MEM_DIR) $(DIR_MEM)/.*.hex_stamp xcelium.d irun.history irun.log
+
+gen_batch: clean_regress
 	@mkdir -p $(DIR_TESTS)
 	@sh -c ' \
 		idx=0; \
